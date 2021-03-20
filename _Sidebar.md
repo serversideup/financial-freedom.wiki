@@ -1,2 +1,2 @@
-> 🏚 Home
-🏛 Application Structure
+* 🏚 Home
+* 🏛 Application Structure
