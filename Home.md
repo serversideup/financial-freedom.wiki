@@ -11,7 +11,7 @@ If you want to contribute code, we are more than thankful 🙏! Be sure to famil
 ## Getting Started
 
 * How to Contribute
-* Application Structure
+* [🏛 Application Structure](https://github.com/serversideup/stoic-money/wiki/Application-Structure)
 
 
 
