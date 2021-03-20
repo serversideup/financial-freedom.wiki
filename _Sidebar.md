@@ -1,3 +1,8 @@
-[🏚 Home](https://github.com/serversideup/stoic-money/wiki)
-[🏛 Application Structure](https://github.com/serversideup/stoic-money/wiki/Application-Structure)
-[🧾 Transactions](https://github.com/serversideup/stoic-money/wiki/Transactions)
+## Home
+* [🏚 Home](https://github.com/serversideup/stoic-money/wiki)
+
+## Application Structure
+* [🏛 Application Structure](https://github.com/serversideup/stoic-money/wiki/Application-Structure)
+
+### Transactions
+* [🧾 Transactions](https://github.com/serversideup/stoic-money/wiki/Transactions)
