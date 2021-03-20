@@ -10,8 +10,8 @@ If you want to contribute code, we are more than thankful 🙏! Be sure to famil
 
 ## Getting Started
 
-How to Contribute
-Application Structure
+* How to Contribute
+* Application Structure
 
 
 
