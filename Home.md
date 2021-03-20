@@ -12,7 +12,7 @@ If you want to contribute code, we are more than thankful 🙏! Be sure to famil
 
 * How to Contribute
 * [🏛 Application Structure](https://github.com/serversideup/stoic-money/wiki/Application-Structure)
-* * [🧾 Transactions](https://github.com/serversideup/stoic-money/wiki/Transactions)
+  * [🧾 Transactions](https://github.com/serversideup/stoic-money/wiki/Transactions)
 
 
 
