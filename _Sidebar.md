@@ -6,3 +6,4 @@
 
 ### Transactions
 * [🧾 Transactions](https://github.com/serversideup/stoic-money/wiki/Transactions)
+* [🎊 Transactions Splits](https://github.com/serversideup/stoic-money/wiki/Transactions-Splits)
