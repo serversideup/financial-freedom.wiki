@@ -5,3 +5,4 @@
 * [🏛 Application Structure](https://github.com/serversideup/stoic-money/wiki/Application-Structure)
   * [🧾 Transactions](https://github.com/serversideup/stoic-money/wiki/Transactions)
     * [🎊 Splits](https://github.com/serversideup/stoic-money/wiki/Transactions-Splits)
+    * [⭐️ Line Items](https://github.com/serversideup/stoic-money/wiki/Transactions-Line-Items)
