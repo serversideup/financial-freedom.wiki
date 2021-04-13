@@ -1,4 +1,4 @@
-Welcome to the Stoic Money wiki! This wiki documents the internals of Stoic Money to help contributing developers understand the internals of the app and how they can easily contribute.
+## Welcome to the Stoic Money wiki! This wiki documents the internals of Stoic Money to help contributing developers understand the internals of the app and how they can easily contribute.
 
 ## Values
 If you want to contribute code, we are more than thankful 🙏! Be sure to familiarize yourself with our values before getting started:
