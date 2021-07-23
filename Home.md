@@ -1,4 +1,4 @@
-## Welcome to the Stoic Money wiki! This wiki documents the internals of Stoic Money to help contributing developers understand the internals of the app and how they can easily contribute.
+## Welcome to the Financial Freedom wiki! This wiki documents the internals of Financial Freedom to help contributing developers understand the internals of the app and how they can easily contribute.
 
 ## Values
 If you want to contribute code, we are more than thankful 🙏! Be sure to familiarize yourself with our values before getting started:
@@ -11,11 +11,8 @@ If you want to contribute code, we are more than thankful 🙏! Be sure to famil
 ## Getting Started
 
 * How to Contribute
-* [🏛 Application Structure](https://github.com/serversideup/stoic-money/wiki/Application-Structure)
-  * [🧾 Transactions](https://github.com/serversideup/stoic-money/wiki/Transactions)
-    * [🎊 Splits](https://github.com/serversideup/stoic-money/wiki/Transactions-Splits)
-    * [⭐️ Line Items](https://github.com/serversideup/stoic-money/wiki/Transactions-Line-Items)
-  * [🏷 Tags](https://github.com/serversideup/stoic-money/wiki/Tags)
-
-
-
+* [🏛 Application Structure](https://github.com/serversideup/financial-freedom/wiki/Application-Structure)
+  * [🧾 Transactions](https://github.com/serversideup/financial-freedom/wiki/Transactions)
+    * [🎊 Splits](https://github.com/serversideup/financial-freedom/wiki/Transactions-Splits)
+    * [⭐️ Line Items](https://github.com/serversideup/financial-freedom/wiki/Transactions-Line-Items)
+  * [🏷 Tags](https://github.com/serversideup/financial-freedom/wiki/Tags)
